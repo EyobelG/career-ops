@@ -386,6 +386,7 @@ npm i -g @santifer/career-ops
 | [`upskill`](modes/upskill.md) | 根據你已評估的所有報告做技能落差分析 |
 | [`training`](modes/training.md) | 對照你的 North Star 評估課程或證照 |
 | [`project`](modes/project.md) | 評估作品集專案的想法 |
+| [`ideas`](modes/ideas.md) | 彌補JD技能落差的專案與證照點子（免費與付費） |
 
 **系統**
 

@@ -388,6 +388,7 @@ Tất cả đều dùng chung một router, `.agents/skills/career-ops/SKILL.md`
 | [`upskill`](modes/upskill.md) | Phân tích khoảng trống kỹ năng trên các báo cáo đã đánh giá của bạn |
 | [`training`](modes/training.md) | Đánh giá một khóa học hoặc chứng chỉ so với North Star của bạn |
 | [`project`](modes/project.md) | Đánh giá một ý tưởng dự án cho portfolio |
+| [`ideas`](modes/ideas.md) | Ý tưởng dự án và chứng chỉ (miễn phí & trả phí) để lấp khoảng trống kỹ năng của JD |
 
 **Hệ thống**
 

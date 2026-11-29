@@ -387,6 +387,7 @@ Alle deler én ruter, `.agents/skills/career-ops/SKILL.md`, og de samme `modes/*
 | [`upskill`](modes/upskill.md) | Analyse av kompetansegap på tvers av de vurderte rapportene dine |
 | [`training`](modes/training.md) | Vurder et kurs eller en sertifisering opp mot North Star-en din |
 | [`project`](modes/project.md) | Vurder en idé til et porteføljeprosjekt |
+| [`ideas`](modes/ideas.md) | Prosjekt- og sertifiseringsideer (gratis og betalt) for å tette kompetansegapet i en stillingsannonse |
 
 **System**
 

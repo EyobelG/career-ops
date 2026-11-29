@@ -384,6 +384,7 @@ npm i -g @santifer/career-ops
 | [`upskill`](modes/upskill.md) | மதிப்பிடப்பட்ட உங்கள் எல்லா report-களிலும் திறன் இடைவெளி பகுப்பாய்வு |
 | [`training`](modes/training.md) | ஒரு பாடநெறி அல்லது சான்றிதழை உங்கள் North Star-க்கு எதிராக மதிப்பிடு |
 | [`project`](modes/project.md) | ஒரு portfolio project யோசனையை மதிப்பிடு |
+| [`ideas`](modes/ideas.md) | JD-யின் திறன் இடைவெளியை நிரப்ப project மற்றும் certification யோசனைகள் (இலவசம் & கட்டணம்) |
 
 **அமைப்பு**
 

@@ -384,6 +384,7 @@ npm i -g @santifer/career-ops
 | [`upskill`](modes/upskill.md) | تحليل فجوات المهارات عبر تقاريرك المقيَّمة |
 | [`training`](modes/training.md) | تقييم دورة أو شهادة مقابل North Star الخاصة بك |
 | [`project`](modes/project.md) | تقييم فكرة مشروع لمحفظة الأعمال |
+| [`ideas`](modes/ideas.md) | أفكار مشاريع وشهادات (مجانية ومدفوعة) لسد فجوات المهارات في إعلان الوظيفة |
 
 **النظام**
 

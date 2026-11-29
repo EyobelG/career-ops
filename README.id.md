@@ -387,6 +387,7 @@ Semuanya memakai satu router yang sama, `.agents/skills/career-ops/SKILL.md`, da
 | [`upskill`](modes/upskill.md) | Analisis kesenjangan keterampilan dari seluruh laporan Anda yang sudah dievaluasi |
 | [`training`](modes/training.md) | Mengevaluasi kursus atau sertifikasi terhadap North Star Anda |
 | [`project`](modes/project.md) | Mengevaluasi ide proyek portofolio |
+| [`ideas`](modes/ideas.md) | Ide proyek dan sertifikasi (gratis & berbayar) untuk menutup kesenjangan keterampilan pada lowongan |
 
 **Sistem**
 

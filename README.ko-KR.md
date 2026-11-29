@@ -384,6 +384,7 @@ npm i -g @santifer/career-ops
 | [`upskill`](modes/upskill.md) | 평가된 리포트 전체의 스킬 갭 분석 |
 | [`training`](modes/training.md) | 강의나 자격증을 North Star 기준으로 평가 |
 | [`project`](modes/project.md) | 포트폴리오 프로젝트 아이디어 평가 |
+| [`ideas`](modes/ideas.md) | 채용 공고의 스킬 갭을 메우는 프로젝트 및 자격증 아이디어(무료 및 유료) |
 
 **시스템**
 

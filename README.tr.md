@@ -384,6 +384,7 @@ Hepsi tek bir yönlendiriciyi, `.agents/skills/career-ops/SKILL.md`, ve aynı `m
 | [`upskill`](modes/upskill.md) | Değerlendirilmiş raporların genelinde beceri açığı analizi |
 | [`training`](modes/training.md) | Bir kursu veya sertifikayı North Star'ına göre değerlendirir |
 | [`project`](modes/project.md) | Bir portfolyo projesi fikrini değerlendirir |
+| [`ideas`](modes/ideas.md) | İlanın beceri açığını kapatmak için proje ve sertifika fikirleri (ücretsiz ve ücretli) |
 
 **Sistem**
 

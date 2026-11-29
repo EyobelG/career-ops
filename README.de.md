@@ -386,6 +386,7 @@ Alle teilen sich einen Router, `.agents/skills/career-ops/SKILL.md`, und dieselb
 | [`upskill`](modes/upskill.md) | Skill-Gap-Analyse über deine bewerteten Reports hinweg |
 | [`training`](modes/training.md) | Einen Kurs oder ein Zertifikat gegen deinen North Star bewerten |
 | [`project`](modes/project.md) | Eine Portfolio-Projektidee bewerten |
+| [`ideas`](modes/ideas.md) | Projekt- und Zertifikatsideen (kostenlos & kostenpflichtig), um die Skill-Gaps einer Stellenausschreibung zu schließen |
 
 **System**
 

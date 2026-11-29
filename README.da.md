@@ -384,6 +384,7 @@ De deler alle én router, `.agents/skills/career-ops/SKILL.md`, og de samme `mod
 | [`upskill`](modes/upskill.md) | Analyse af kompetencegab på tværs af dine vurderede rapporter |
 | [`training`](modes/training.md) | Vurdér et kursus eller en certificering op mod din North Star |
 | [`project`](modes/project.md) | Vurdér en idé til et portfolioprojekt |
+| [`ideas`](modes/ideas.md) | Projekt- og certificeringsidéer (gratis og betalt) til at lukke et jobopslags kompetencegab |
 
 **System**
 

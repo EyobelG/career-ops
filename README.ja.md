@@ -384,6 +384,7 @@ npm i -g @santifer/career-ops
 | [`upskill`](modes/upskill.md) | 評価済みレポート全体のスキルギャップ分析 |
 | [`training`](modes/training.md) | コースや資格をノーススターに照らして評価 |
 | [`project`](modes/project.md) | ポートフォリオ用プロジェクトのアイデアを評価 |
+| [`ideas`](modes/ideas.md) | 求人のスキルギャップを埋めるプロジェクト・資格アイデア（無料・有料） |
 
 **システム**
 

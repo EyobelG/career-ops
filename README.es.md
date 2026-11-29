@@ -386,6 +386,7 @@ Todos comparten un único enrutador, `.agents/skills/career-ops/SKILL.md`, y los
 | [`upskill`](modes/upskill.md) | Análisis de carencias de habilidades en tus informes evaluados |
 | [`training`](modes/training.md) | Evalúa un curso o certificación frente a tu North Star |
 | [`project`](modes/project.md) | Evalúa una idea de proyecto de portfolio |
+| [`ideas`](modes/ideas.md) | Ideas de proyectos y certificaciones (gratis y de pago) para cerrar las carencias de habilidades de una oferta |
 
 **Sistema**
 

@@ -386,6 +386,7 @@ Toutes partagent un même routeur, `.agents/skills/career-ops/SKILL.md`, et les 
 | [`upskill`](modes/upskill.md) | Analyse des lacunes de compétences sur l'ensemble de tes rapports évalués |
 | [`training`](modes/training.md) | Évaluer un cours ou une certification par rapport à ton North Star |
 | [`project`](modes/project.md) | Évaluer une idée de projet de portfolio |
+| [`ideas`](modes/ideas.md) | Idées de projets et de certifications (gratuites et payantes) pour combler les lacunes de compétences d'une offre |
 
 **Système**
 

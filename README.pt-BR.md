@@ -386,6 +386,7 @@ Todas compartilham um único roteador, `.agents/skills/career-ops/SKILL.md`, e o
 | [`upskill`](modes/upskill.md) | Análise de lacunas de habilidades nos seus relatórios avaliados |
 | [`training`](modes/training.md) | Avalia um curso ou certificação contra o seu North Star |
 | [`project`](modes/project.md) | Avalia uma ideia de projeto de portfólio |
+| [`ideas`](modes/ideas.md) | Ideias de projetos e certificações (gratuitas e pagas) para fechar as lacunas de habilidades de uma vaga |
 
 **Sistema**
 

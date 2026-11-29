@@ -384,6 +384,7 @@ Wszystkie korzystają z jednego routera, `.agents/skills/career-ops/SKILL.md`, i
 | [`upskill`](modes/upskill.md) | Analiza luk w umiejętnościach na podstawie Twoich ocenionych raportów |
 | [`training`](modes/training.md) | Ocenia kurs lub certyfikat względem Twojego North Star |
 | [`project`](modes/project.md) | Ocenia pomysł na projekt do portfolio |
+| [`ideas`](modes/ideas.md) | Pomysły na projekty i certyfikaty (bezpłatne i płatne), by domknąć luki w umiejętnościach z ogłoszenia |
 
 **System**
 
