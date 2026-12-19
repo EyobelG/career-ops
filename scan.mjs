@@ -37,7 +37,7 @@
  *   node scan.mjs --help                       # print this usage block and exit
  */
 
-import { buildWorkplacePolicy, homeCountryCodes, isCountryKeyword, namesPlaceOutsideHome } from './providers/_country.mjs';
+import { buildWorkplacePolicy, foreignCityMatchesCountryCode, homeCountryCodes, isCountryKeyword, namesPlaceOutsideHome } from './providers/_country.mjs';
 import {
   closeSync,
   existsSync,
@@ -683,6 +683,9 @@ const USPS_CODES = new Set(USPS_STATES.map(([, abbr]) => abbr));
 function placesWithoutCountryCode(lower) {
   return lower.split(/[;·]/).flatMap((place) => {
     const parts = place.split(',');
+    if (parts.slice(1).some((part, i) => /^\p{L}{2}$/u.test(part.trim()) && foreignCityMatchesCountryCode(parts.slice(0, i + 1).join(','), part.trim()))) {
+      return [];
+    }
     const code = parts.at(-1).trim();
     if (parts.length < 2 || !/^\p{L}{2}$/u.test(code)) return [place];
     if (parts.length === 2) {

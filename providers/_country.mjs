@@ -218,7 +218,7 @@ const uspsStateCodesBeatingIso = (text) => {
       if (headCode && headCode === parts[0]) {
         ignore.add(headCode);
         ignore.add(last);
-      } else if (cityWords(parts[0]).length && !regionLabel(parts[0])) ignore.add(last);
+      } else if (cityWords(parts[0]).length && !regionLabel(parts[0]) && !foreignCityMatchesCountryCode(parts[0], last)) ignore.add(last);
       continue;
     }
     if (parts.length === 1 && !/-\s*[a-z]{2,3}$/.test(place)) {
@@ -453,6 +453,28 @@ const AMBIGUOUS_CITIES = [['GB', 'london'], ['FR', 'paris'], ['IE', 'dublin'], [
   .map(([codes, name]) => ({ codes: codes.split(' '), match: word(name) }));
 const PLACES = [...COUNTRY_NAMES, ...COUNTRY_ALIASES].map(c => ({ codes: [c.code], match: c.match }))
   .concat(PLACE_ALIASES.map(([code, name]) => ({ codes: [code], match: word(name) })));
+const PLACE_ALIAS_MATCHERS_BY_CODE = PLACE_ALIASES.reduce((map, [code, name]) => {
+  const matchers = map.get(code) ?? [];
+  matchers.push(word(name));
+  map.set(code, matchers);
+  return map;
+}, new Map());
+
+/**
+ * Whether a place names a curated foreign city/place from PLACE_ALIASES whose
+ * own ISO country code is `code` (so "Pune, IN" is India, not Indiana, while
+ * "Ottawa, IL" and "Malta, MT" keep their US state).
+ * @param {unknown} place
+ * @param {unknown} code
+ * @returns {boolean}
+ */
+export function foreignCityMatchesCountryCode(place, code) {
+  const upper = fold(code).toUpperCase();
+  const matchers = PLACE_ALIAS_MATCHERS_BY_CODE.get(upper);
+  if (!matchers) return false;
+  const text = fold(place);
+  return matchers.some(match => match.test(text));
+}
 // These regions never include the US or Canada.
 const REGION_LABEL = /(?<![\p{L}\p{N}])(?:emea|apac|europe|latam)(?![\p{L}\p{N}])/u;
 const NORTH_AMERICA = new Set(['US', 'CA']);
@@ -498,8 +520,12 @@ export function namesPlaceOutsideHome(location, home, namesUsState = false) {
     if (GEORGIA.test(segment)) named.push(['GE', 'US']);
     const part = segment.replace(US_STATE_NAMES_WITH_COUNTRY_WORD, ' ');
     named.push(...PLACES.filter(p => p.match.test(part)).map(p => p.codes));
-    // "Bremen, DE" stays Germany for a German home; elsewhere ", DE" is Delaware.
-    const usStateCode = [...USPS_STATE_CODES].some(code => !home.has(isoCountryCode(code)) && new RegExp(`,\\s*${code}(?![\\p{L}\\p{N}])`, 'u').test(part));
+    // "Bremen, DE" stays Germany for a German home; elsewhere ", DE" is Delaware,
+    // unless the place names a curated foreign city whose own country is that code.
+    const usStateCode = splitPlaces(part).some((place) => {
+      const trimmed = place.trim();
+      return [...USPS_STATE_CODES].some(code => !home.has(isoCountryCode(code)) && !foreignCityMatchesCountryCode(trimmed, code) && new RegExp(`,\\s*${code}(?![\\p{L}\\p{N}])`, 'u').test(trimmed));
+    });
     const usState = typeof namesUsState === 'function' ? namesUsState(segment) : namesUsState;
     if (usState || usStateCode || US_MARKER.test(part)) named.push(['US']);
     else named.push(...AMBIGUOUS_CITIES.filter(p => p.match.test(part)).map(p => p.codes));
